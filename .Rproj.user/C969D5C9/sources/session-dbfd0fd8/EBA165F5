@@ -3,7 +3,7 @@
     "path": "~/GitHub/addnumbers/R/sum_numbers.R",
     "project_path": "R/sum_numbers.R",
     "type": "r_source",
-    "hash": "4207691582",
+    "hash": "0",
     "contents": "",
     "dirty": false,
     "created": 1757427204157.0,
@@ -12,15 +12,15 @@
     "properties": {
         "source_window_id": "",
         "Source": "Source",
-        "cursorPosition": "8,35",
-        "scrollLine": "0"
+        "cursorPosition": "10,0",
+        "scrollLine": "1"
     },
     "folds": "",
-    "lastKnownWriteTime": 1757574700,
+    "lastKnownWriteTime": 1757576217,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1757574700665,
+    "last_content_update": 1757576217586,
     "read_only": false,
     "read_only_alternatives": []
 }
